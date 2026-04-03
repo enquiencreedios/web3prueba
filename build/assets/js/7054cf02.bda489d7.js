@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkmy_website_2=globalThis.webpackChunkmy_website_2||[]).push([[2052],{7960(e){e.exports=JSON.parse('{"metadata":{"permalink":"/my-website2/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":4,"blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
