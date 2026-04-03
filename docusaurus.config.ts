@@ -18,12 +18,12 @@ const config: Config = {
   url: 'https://enquiencreedios.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/my-website2/',
+  baseUrl: '/web3prueba/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
   organizationName: 'enquiencreedios', // Usually your GitHub org/user name.
-  projectName: 'my-website2', // Usually your repo name.
+  projectName: 'web3prueba', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
